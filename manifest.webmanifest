@@ -1,0 +1,12 @@
+{
+  "name": "Pocketwave Local Music",
+  "short_name": "Pocketwave",
+  "description": "Pemutar musik lokal dan playlist pribadi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "orientation": "portrait",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
